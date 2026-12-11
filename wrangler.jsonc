@@ -1,6 +1,6 @@
-// Cloudflare Worker that only serves the static copy in public/ (/a is served from a.html).
+// Cloudflare Worker that redirects to https://lyberosis.asia (see src/index.js). It used to serve the static copy in public/.
 {
   "name": "lyberosis",
-  "compatibility_date": "2026-11-01",
-  "assets": { "directory": "./public" }
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01"
 }
